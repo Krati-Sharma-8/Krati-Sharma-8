@@ -6,7 +6,7 @@
 
 *Building reliable backend systems and intelligent software.*
 
-[Portfolio](https://krati-sharma-engineering.aridpin2.chatgpt.site/) · [Résumé](https://krati-sharma-engineering.aridpin2.chatgpt.site/resume/) · [LinkedIn](https://www.linkedin.com/in/krati-sharma-profile/) · [Email](mailto:kratisharma2480@gmail.com)
+[Portfolio](https://kratisharma.vercel.app/) · [Résumé](https://kratisharma.vercel.app/resume/) · [LinkedIn](https://www.linkedin.com/in/krati-sharma-profile/) · [Email](mailto:kratisharma2480@gmail.com)
 
 ## About Me
 
@@ -63,4 +63,4 @@ An interactive exploration of retrieval-augmented generation, demonstrating how 
 
 I'm interested in building impactful software across backend engineering, distributed systems and Applied AI, and exploring opportunities where these domains intersect.
 
-[LinkedIn](https://www.linkedin.com/in/krati-sharma-profile/) · [Email](mailto:kratisharma2480@gmail.com) · [Portfolio](https://krati-sharma-engineering.aridpin2.chatgpt.site/)
+[LinkedIn](https://www.linkedin.com/in/krati-sharma-profile/) · [Email](mailto:kratisharma2480@gmail.com) · [Portfolio](https://kratisharma.vercel.app/)
