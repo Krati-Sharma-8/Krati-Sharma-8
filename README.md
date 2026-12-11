@@ -22,7 +22,7 @@ I'm particularly interested in the intersection of backend engineering, distribu
 
 | Domain | Technologies & Concepts |
 |---|---|
-| **Languages** | Go, Python, Java, TypeScript |
+| **Languages** | Go, Python, Java, TypeScript, C++ |
 | **Backend Engineering** | REST APIs, gRPC, Microservices, Asynchronous Processing, API Design |
 | **Applied AI & Agentic Systems** | LLM Integration, Agentic AI, RAG, MCP, Model Inference, AI Workflow Orchestration |
 | **Distributed Systems & Data** | System Design, PostgreSQL, MySQL, Redis, Apache Kafka |
